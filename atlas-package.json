@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.shell.elvish",
+  "name": "Elvish",
+  "version": "1.0.0",
+  "kind": "shell",
+  "appDir": "app",
+  "summary": "Elvish for Cosmos: expressive language, structured pipeline values.",
+  "description": "Elvish for Cosmos: expressive language, structured pipeline values.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "shell",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "elvish"
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Elvish for Cosmos</title>
+<style>
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#000; color:#c6c6c6;
+    font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  main { max-width:64ch; padding:24px; }
+  h1 { font-size:16px; color:#fff; font-weight:400; }
+  pre { color:#8a8a8a; }
+  code { color:#e8edf5; }
+  p { color:#8a8a8a; }
+  ul { color:#8a8a8a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Elvish 1.0.0 — Cosmos shell package</h1>
+  <p>Elvish for Cosmos: expressive language, structured pipeline values.</p>
+  <pre><code>{cwd}></code></pre>
+  <p>Prompt template shipped by this package:</p>
+  <pre><code>{user}@{host}:{cwd}></code></pre>
+  <ul>
+    <li>structured-values</li>
+    <li>lambda</li>
+    <li>modules</li>
+  </ul>
+  <p>Upstream default prompt: <code>tilde-abbr $pwd + '> '</code> (elvish edit docs: default edit:prompt).</p>
+  <p>This bundle is the Atlas package record. Switching shells happens in
+  tty1 via <code>os shell set elvish</code>; the prompt above is read from
+  <code>shell.json</code> once the package is installed.</p>
+</main>
+</body>
+</html>

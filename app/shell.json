@@ -1,0 +1,12 @@
+{
+  "shell": "elvish",
+  "prompt": "{cwd}>",
+  "description": "Elvish for Cosmos: expressive language, structured pipeline values.",
+  "features": [
+    "structured-values",
+    "lambda",
+    "modules"
+  ],
+  "upstream_prompt": "tilde-abbr $pwd + '> '",
+  "upstream_source": "elvish edit docs: default edit:prompt"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.shell.elvish",
+  "name": "Elvish",
+  "version": "1.0.0",
+  "kind": "shell",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "elvish"
+  ]
+}
